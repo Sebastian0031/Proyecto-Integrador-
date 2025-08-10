@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registro</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="Formulario">
+        <h1>Registro</h1>
+        <form id="registerForm" method="post" action="#">
+            <div class="input-group">
+                <input type="text" id="nombre" name="nombre" required placeholder="Nombre" />
+            </div>
+            <div class="input-group">
+                <input type="text" id="apellido" name="apellido" required placeholder="Apellidos" />
+                <div class="input-group">
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" required placeholder="Correo electrónico" autocomplete="email" />
+                    </div>
+                  </div>
+                  <div class="input-group">
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Teléfono" />
+                  </div>
+                <input type="password" id="password" name="password" required placeholder="Contraseña" autocomplete="new-password" />
+            </div>
+            <div class="input-group">
+                <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirmar contraseña" autocomplete="new-password" />
+            </div>
+            <input type="submit" value="Registrar" />
+            <div class="iniciar-sesion">
+                Ya tengo una cuenta. <a href="index.html">Iniciar sesión</a>
+            </div>
+            
+        </form>
+    </div>
+    <div id="mensaje-sistema"></div>
+    <script src="registro.js"></script>
+</body>
+</html>

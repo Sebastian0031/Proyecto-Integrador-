@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inicio de sesión</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div id="mensaje-login" style="display:none; padding: 10px; margin-bottom: 15px; border-radius: 6px;"></div>
+    <div class="Formulario">
+        <div class="logo-banco">
+            <img src="/img/logo_Mesa de trabajo 1.png" alt="Logo del Banco" />
+        </div>
+        <h1>Inicio de sesión</h1>
+        <form id="loginForm" method="post" action="#">
+            <div class="input-group">
+                <input type="tel" id="telefono" name="telefono" required placeholder="Número de teléfono" autocomplete="tel" />
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" name="password" required placeholder="Contraseña" autocomplete="current-password" />
+            </div>
+            <div class="recordar">
+                <a href="recuperar.html">¿Olvidaste tu contraseña?</a>
+            </div>
+            <br>
+            <input type="submit" value="Iniciar" />
+            <div class="registrarse">
+                Quiero hacer el <a href="registro.html">Registro</a>
+            </div>
+        </form>
+<div id="pantalla-carga">
+    <div class="mensaje-carga">Inicio de sesión exitoso. Cargando cuenta...</div>
+    <div class="spinner"></div>
+</div>
+</body>
+<script src="login.js"></script>
+</html>

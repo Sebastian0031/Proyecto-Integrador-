@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Configuración de cuenta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="panel-control">
+    <h1>Configuración de la cuenta</h1>
+
+    <form id="config-form">
+      <label for="nuevoNombre">Nombre:</label>
+      <input type="text" id="nuevoNombre" required />
+
+      <label for="nuevoApellido">Apellido:</label>
+      <input type="text" id="nuevoApellido" required />
+
+      <label for="nuevoTelefono">Teléfono:</label>
+      <input type="tel" id="nuevoTelefono" required />
+
+      <label for="nuevoEmail">Correo electrónico:</label>
+      <input type="email" id="nuevoEmail" required />
+
+      <input type="submit" value="Guardar cambios" />
+    </form>
+
+    <hr style="margin: 20px 0;" />
+    <br /><br />
+    <hr style="margin: 20px 0;" />
+    
+    <h3>Cambiar Contraseña</h3>
+    <form id="password-form">
+        <label for="nuevaPassword">Nueva contraseña:</label>
+        <input type="password" id="nuevaPassword" required />
+        <label for="confirmarPassword">Confirmar contraseña:</label>
+        <input type="password" id="confirmarPassword" required />
+        <input type="submit" value="Cambiar Contraseña" />
+    </form>
+    
+    <br><br/>
+    <a href="Panel.html" style="text-decoration: underline;">← Volver al panel</a>
+    
+    <div id="mensaje-sistema" style="margin-top: 20px;"></div>
+    <button id="eliminar-cuenta" style="background-color: #e74c3c; color: white; border: none; padding: 10px 20px; border-radius: 6px;">
+      Eliminar cuenta
+    </button>
+    <hr style="margin: 30px 0;" />
+</div>
+<div id="mensaje-sistema"></div>
+
+<div id="modal-eliminar" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar-modal" id="cerrar-modal">&times;</span>
+    <h3>¿Estás seguro de que deseas eliminar tu cuenta?</h3>
+    <p>Esta acción no se puede deshacer.</p>
+    <div style="margin-top: 20px; text-align: right;">
+      <button id="cancelar-eliminacion">Cancelar</button>
+      <button id="confirmar-eliminacion" style="background-color: #e74c3c; color: white;">Eliminar cuenta</button>
+    </div>
+  </div>
+</div>
+
+<script src="configuracion.js"></script>
+</body>
+</html>
